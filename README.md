@@ -12,19 +12,6 @@ Java backend developer from Delhi NCR. I've been building Spring Boot apps, REST
 
 ---
 
-## 💼 Experience
-
-**Software Engineer, Ingenious Edge** (Feb 2026 – Present)
-Backend web apps in Java and Spring Boot using microservices and REST APIs. I handle every layer (controller, service, repository, database) and built a document-processing service with Apache Tika.
-
-**Software Engineer Trainee, Kodnest Technologies** (Aug 2025 – Feb 2026)
-Full-stack features with Java, Spring Boot, React and MySQL. Built REST APIs for the React frontend, added validation and error handling.
-
-**Associate Software Engineer, TechShiney** (Sep 2024 – Aug 2025)
-Salesforce and MuleSoft integration work: Apex triggers, custom objects, workflows, and MuleSoft APIs with DataWeave.
-
----
-
 ## 🌱 Skills & Technologies
 
 | Category | Technologies |
